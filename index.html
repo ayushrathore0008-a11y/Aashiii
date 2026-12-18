@@ -1,0 +1,700 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#100817">
+<title>For Aashi ♡</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+* {
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+:root {
+  --pink:#ff8db7;
+  --light:#ffd6e5;
+  --muted:#c9b3c9;
+  --bg:#100817;
+}
+
+html {
+  scroll-behavior:smooth;
+}
+
+body {
+  background:var(--bg);
+  color:#fff1f6;
+  font-family:'Poppins',sans-serif;
+  overflow-x:hidden;
+}
+
+body::before {
+  content:"";
+  position:fixed;
+  inset:0;
+  pointer-events:none;
+  z-index:0;
+  background:
+    radial-gradient(ellipse at 15% 15%,#70264d35,transparent 45%),
+    radial-gradient(ellipse at 85% 75%,#54275e30,transparent 45%);
+}
+
+#progress {
+  position:fixed;
+  top:0;
+  left:0;
+  height:3px;
+  width:0;
+  background:linear-gradient(90deg,#d65c9a,#ffb4d0);
+  z-index:1000;
+}
+
+#floating {
+  position:fixed;
+  inset:0;
+  pointer-events:none;
+  overflow:hidden;
+  z-index:1;
+}
+
+.particle {
+  position:absolute;
+  bottom:-30px;
+  color:var(--pink);
+  opacity:0;
+  animation:floatUp linear forwards;
+  text-shadow:0 0 12px #ff8db7;
+}
+
+@keyframes floatUp {
+  0% {transform:translateY(0) rotate(0);opacity:0}
+  15% {opacity:.65}
+  100% {transform:translateY(-110vh) rotate(50deg);opacity:0}
+}
+
+nav {
+  position:fixed;
+  top:0;
+  width:100%;
+  z-index:100;
+  display:flex;
+  justify-content:center;
+  gap:20px;
+  padding:18px 10px;
+  background:#100817c9;
+  backdrop-filter:blur(15px);
+  border-bottom:1px solid #ffffff10;
+}
+
+nav a {
+  text-decoration:none;
+  color:#d6b9ce;
+  font-size:10px;
+  letter-spacing:1px;
+  white-space:nowrap;
+  transition:.3s;
+}
+
+nav a:hover {color:var(--pink)}
+
+section {
+  position:relative;
+  z-index:2;
+  min-height:100vh;
+  padding:120px 22px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  border-bottom:1px solid #ff9dc01c;
+}
+
+.inner {
+  max-width:760px;
+  width:100%;
+  margin:auto;
+}
+
+h1,h2,h3 {
+  font-family:'Playfair Display',serif;
+  font-weight:400;
+}
+
+h1 {
+  font-size:clamp(48px,10vw,85px);
+  line-height:1.15;
+}
+
+h2 {
+  font-size:clamp(35px,7vw,58px);
+  color:var(--light);
+  line-height:1.25;
+}
+
+.eyebrow {
+  color:var(--pink);
+  letter-spacing:4px;
+  font-size:10px;
+  margin-bottom:25px;
+}
+
+p {
+  color:var(--muted);
+  font-size:14px;
+  line-height:2.1;
+  margin:20px auto;
+  max-width:620px;
+  font-weight:300;
+}
+
+.italic {
+  font-family:'Playfair Display',serif;
+  font-style:italic;
+  font-size:clamp(23px,5vw,34px);
+  line-height:1.6;
+  color:var(--light);
+  margin:30px auto;
+}
+
+.btn {
+  display:inline-block;
+  padding:14px 32px;
+  margin-top:25px;
+  border-radius:50px;
+  background:linear-gradient(120deg,#ff9cbe,#d65e99);
+  color:#24101e;
+  font-size:12px;
+  font-weight:500;
+  text-decoration:none;
+  border:none;
+  cursor:pointer;
+  transition:.3s;
+}
+
+.btn:hover {
+  transform:translateY(-4px);
+  box-shadow:0 0 25px #ff8db755;
+}
+
+/* HERO */
+
+.hero {
+  background:radial-gradient(ellipse at center,#66254165,transparent 70%);
+}
+
+.hero h1 span {
+  color:var(--pink);
+  font-style:italic;
+}
+
+.hero-sub {
+  font-family:'Playfair Display',serif;
+  font-size:22px;
+  color:var(--light);
+  margin-top:20px;
+}
+
+.heart {
+  display:block;
+  font-size:40px;
+  color:var(--pink);
+  margin-top:40px;
+  animation:pulse 2s infinite;
+}
+
+@keyframes pulse {
+  50% {transform:scale(1.2)}
+}
+
+.scroll {
+  margin-top:65px;
+  color:var(--pink);
+  font-size:10px;
+  letter-spacing:4px;
+  animation:bounce 2s infinite;
+}
+
+@keyframes bounce {
+  50% {transform:translateY(10px)}
+}
+
+/* STORY */
+
+.story-box {
+  border:1px solid #ff9dc033;
+  border-radius:20px;
+  background:#ffffff08;
+  padding:35px 25px;
+  margin:35px auto;
+}
+
+/* LITTLE THINGS */
+
+.cards {
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:15px;
+  margin-top:40px;
+}
+
+.card {
+  border:1px solid #ff9dc02b;
+  background:#ffffff08;
+  border-radius:18px;
+  padding:25px 12px;
+  transition:.4s;
+}
+
+.card:hover {
+  transform:translateY(-7px);
+  background:#ff91b514;
+}
+
+.card span {font-size:28px}
+
+.card h3 {
+  color:var(--light);
+  font-size:21px;
+  margin:12px 0;
+}
+
+.card p {
+  font-size:12px;
+  margin:5px auto;
+}
+
+/* DEHRADUN */
+
+.dehradun {
+  background:radial-gradient(ellipse at center,#652b5145,transparent 70%);
+}
+
+.date {
+  color:var(--pink);
+  letter-spacing:4px;
+  font-size:11px;
+  margin:30px auto;
+}
+
+.memory {
+  padding:35px 25px;
+  border:1px solid #ff9dc044;
+  border-radius:22px;
+  background:#ffffff08;
+  margin:30px auto;
+}
+
+/* DISTANCE */
+
+.distance {
+  background:radial-gradient(ellipse at center,#30234e70,transparent 70%);
+}
+
+/* PROMISES */
+
+.promises-list {
+  max-width:480px;
+  margin:35px auto;
+  text-align:left;
+}
+
+.promise {
+  padding:17px 10px;
+  border-bottom:1px solid #ff9dc02b;
+  color:var(--light);
+  font-family:'Playfair Display',serif;
+  font-size:19px;
+}
+
+.promise span {
+  color:var(--pink);
+  margin-right:12px;
+}
+
+/* LETTER */
+
+.letter-box {
+  border:1px solid #ff9dc044;
+  border-radius:22px;
+  padding:35px 24px;
+  background:#ffffff08;
+  margin:35px auto;
+}
+
+/* ANIMATIONS */
+
+.reveal {
+  opacity:0;
+  transform:translateY(35px);
+  transition:opacity 1s ease,transform 1s ease;
+}
+
+.reveal.show {
+  opacity:1;
+  transform:translateY(0);
+}
+
+footer {
+  position:relative;
+  z-index:2;
+  text-align:center;
+  padding:35px 15px;
+  color:#c49bb3;
+  font-size:10px;
+  letter-spacing:3px;
+}
+
+@media(max-width:600px) {
+  nav {
+    justify-content:flex-start;
+    overflow-x:auto;
+    gap:17px;
+  }
+
+  section {
+    padding:110px 20px;
+  }
+
+  .cards {gap:10px}
+  .card {padding:20px 8px}
+  p {font-size:13px}
+}
+
+@media(prefers-reduced-motion:reduce) {
+  *,*::before,*::after {
+    animation:none!important;
+    scroll-behavior:auto!important;
+    transition:none!important;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div id="progress"></div>
+<div id="floating"></div>
+
+<nav>
+  <a href="#home">HOME</a>
+  <a href="#story">STORY</a>
+  <a href="#little">LITTLE THINGS</a>
+  <a href="#memory">DEHRADUN</a>
+  <a href="#distance">DISTANCE</a>
+  <a href="#promises">DREAMS</a>
+  <a href="#letter">LETTER</a>
+</nav>
+
+<!-- HOME -->
+
+<section class="hero" id="home">
+  <div class="inner reveal">
+    <div class="eyebrow">A LITTLE WORLD MADE FOR YOU</div>
+    <h1>Hey, <span>Aashi</span> ♡</h1>
+    <div class="hero-sub">Something special, just for you...</div>
+
+    <p>
+      No special occasion.
+      No particular reason.
+      Just a little reminder that someone
+      is really happy to have you in their life.
+    </p>
+
+    <a href="#story" class="btn">Enter our little world ♡</a>
+
+    <span class="heart">♡</span>
+    <div class="scroll">SCROLL TO EXPLORE ↓</div>
+  </div>
+</section>
+
+<!-- STORY -->
+
+<section id="story">
+  <div class="inner reveal">
+    <div class="eyebrow">CHAPTER 01 · OUR STORY</div>
+    <h2>Somehow,<br>it became you.</h2>
+
+    <div class="story-box">
+      <p>
+        Who knew that a simple conversation
+        could slowly become such a beautiful
+        part of our lives?
+      </p>
+
+      <p>
+        From random messages to endless talks,
+        from knowing each other through a screen
+        to finally meeting in person.
+      </p>
+
+      <p>
+        Every little step brought us
+        a little closer.
+      </p>
+    </div>
+
+    <div class="italic">
+      "And I'm really glad our paths crossed."
+    </div>
+  </div>
+</section>
+
+<!-- LITTLE THINGS -->
+
+<section id="little">
+  <div class="inner reveal">
+    <div class="eyebrow">CHAPTER 02 · LITTLE THINGS</div>
+    <h2>It's always the little things.</h2>
+
+    <p>
+      Sometimes the smallest things become
+      the most beautiful memories.
+    </p>
+
+    <div class="cards">
+      <div class="card">
+        <span>🌷</span>
+        <h3>Your Smile</h3>
+        <p>A little happiness in an ordinary day.</p>
+      </div>
+
+      <div class="card">
+        <span>🌙</span>
+        <h3>Our Talks</h3>
+        <p>Conversations worth remembering.</p>
+      </div>
+
+      <div class="card">
+        <span>🦋</span>
+        <h3>Your Presence</h3>
+        <p>Even from miles away.</p>
+      </div>
+
+      <div class="card">
+        <span>💌</span>
+        <h3>Our Memories</h3>
+        <p>Little moments that mean so much.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DEHRADUN -->
+
+<section class="dehradun" id="memory">
+  <div class="inner reveal">
+    <div class="eyebrow">CHAPTER 03 · A SPECIAL MEMORY</div>
+
+    <h2>The night Dehradun<br>became our memory.</h2>
+
+    <div class="date">04 OCTOBER 2026 · DEHRADUN</div>
+
+    <div class="memory">
+      <div class="italic">
+        "From a screen to standing right next to you."
+      </div>
+
+      <p>
+        After so many conversations and so many
+        days of waiting, we finally met.
+      </p>
+
+      <p>
+        And then came that midnight adventure.
+        Walking through the streets together,
+        hiding our faces with our T-shirts,
+        and enjoying those little moments.
+      </p>
+
+      <p>
+        Maybe it was just an ordinary night
+        for the rest of the world,
+        but for us, it became something
+        worth remembering.
+      </p>
+    </div>
+
+    <div class="italic">
+      "Some memories never need a photograph."
+    </div>
+  </div>
+</section>
+
+<!-- DISTANCE -->
+
+<section class="distance" id="distance">
+  <div class="inner reveal">
+    <div class="eyebrow">CHAPTER 04 · MILES APART</div>
+
+    <h2>Different places,<br>same little story.</h2>
+
+    <p>
+      Sometimes I wish meeting you didn't require
+      planning journeys, checking dates
+      and counting hours.
+    </p>
+
+    <p>
+      But until every goodbye becomes
+      a see-you-soon, we have our memories,
+      our conversations and all the little
+      things that keep us connected.
+    </p>
+
+    <div class="italic">
+      "Distance is only one part of our story,
+      not the whole story."
+    </div>
+  </div>
+</section>
+
+<!-- DREAMS -->
+
+<section id="promises">
+  <div class="inner reveal">
+    <div class="eyebrow">CHAPTER 05 · SOMEDAY</div>
+
+    <h2>So many memories<br>yet to make.</h2>
+
+    <p>
+      There are still so many little moments
+      I look forward to.
+    </p>
+
+    <div class="promises-list">
+      <div class="promise"><span>♡</span> More random trips together</div>
+      <div class="promise"><span>♡</span> More midnight conversations</div>
+      <div class="promise"><span>♡</span> More silly moments</div>
+      <div class="promise"><span>♡</span> More places to explore</div>
+      <div class="promise"><span>♡</span> More beautiful memories</div>
+    </div>
+
+    <div class="italic">
+      "The best chapters are still waiting to be written."
+    </div>
+  </div>
+</section>
+
+<!-- FINAL LETTER -->
+
+<section id="letter">
+  <div class="inner reveal">
+    <div class="eyebrow">ONE LAST THING · FOR YOU</div>
+
+    <h2>A little letter<br>for Aashi.</h2>
+
+    <div class="letter-box">
+      <p>Dear Aashi,</p>
+
+      <p>
+        Thank you for being a part of my life.
+        Thank you for all the laughs,
+        the memories and all those little moments
+        that mean more than words can explain.
+      </p>
+
+      <p>
+        I hope we keep growing together,
+        exploring new places and collecting
+        countless memories along the way.
+      </p>
+
+      <p>
+        And whenever we look back,
+        I hope we always find a reason to smile.
+      </p>
+
+      <div class="italic">
+        Love you more with every passing day. ♡
+      </div>
+
+      <p>Made with love, just for you.</p>
+    </div>
+
+    <button class="btn" id="surpriseBtn">
+      One last surprise ♡
+    </button>
+
+    <p id="surprise" hidden>
+      If I could relive one little moment,
+      I'd choose the happiness of meeting you
+      all over again. ❤️
+    </p>
+
+    <span class="heart">♡</span>
+  </div>
+</section>
+
+<footer>
+  A LITTLE WORLD · MADE WITH LOVE ♡
+</footer>
+
+<script>
+
+/* FLOATING OBJECTS */
+
+const floating = document.getElementById('floating');
+const symbols = ['♡','♥','✦','✧','❀'];
+
+function makeParticle() {
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+  const p = document.createElement('span');
+  p.className = 'particle';
+  p.textContent = symbols[Math.floor(Math.random()*symbols.length)];
+
+  p.style.left = Math.random()*100+'vw';
+  p.style.fontSize = (12+Math.random()*17)+'px';
+  p.style.animationDuration = (8+Math.random()*8)+'s';
+
+  floating.appendChild(p);
+
+  setTimeout(() => p.remove(),17000);
+}
+
+setInterval(makeParticle,800);
+
+/* SCROLL REVEAL */
+
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if(entry.isIntersecting) {
+      entry.target.classList.add('show');
+    }
+  });
+},{threshold:.12});
+
+document.querySelectorAll('.reveal').forEach(el => {
+  observer.observe(el);
+});
+
+/* PROGRESS BAR */
+
+window.addEventListener('scroll', () => {
+  const max = document.documentElement.scrollHeight-innerHeight;
+  const value = max > 0 ? scrollY/max*100 : 0;
+
+  document.getElementById('progress').style.width=value+'%';
+},{passive:true});
+
+/* SURPRISE */
+
+document.getElementById('surpriseBtn').addEventListener('click',function(){
+  const msg = document.getElementById('surprise');
+  msg.hidden = false;
+  this.textContent = 'Sending you more love ♡';
+  this.disabled = true;
+  msg.scrollIntoView({behavior:'smooth',block:'center'});
+});
+
+</script>
+
+</body>
+  </html>
+  
